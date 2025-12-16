@@ -11,6 +11,7 @@ require 'functions.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 
+
 $q = $_GET['q'];
 $params = explode('/', $q);
 $data = 0;
